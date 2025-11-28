@@ -1,0 +1,107 @@
+body {
+            background: #f1f3f6;
+            font-family: "Poppins", sans-serif;
+        }
+
+        
+        .hero {
+            background: linear-gradient(135deg, #5C6EFF, #4ADFFF, #7CFECF);
+            padding: 38px 20px;      
+            text-align: center;
+            color: white;
+            border-radius: 0 0 30px 30px;
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.18);
+            background-size: 300% 300%;
+            animation: heroAnim 7s infinite alternate;
+        }
+
+        @keyframes heroAnim {
+            0% { background-position: left top; }
+            100% { background-position: right bottom; }
+        }
+
+        .hero h1 {
+            font-size: 34px;
+            font-weight: 900;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 15px;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+       
+        .search-wrapper {
+            display: flex;
+            justify-content: center;
+            margin-top: -22px;
+        }
+
+        .search-box {
+            width: 60%;
+            max-width: 600px;
+            background: rgba(255,255,255,0.85);
+            padding: 12px 20px;
+            border-radius: 40px;
+            box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+            backdrop-filter: blur(6px);
+            transition: 0.2s;
+        }
+
+        .search-box:hover {
+            box-shadow: 0px 8px 20px rgba(0,150,255,0.35);
+        }
+
+        .search-box input {
+            border: none;
+            background: transparent;
+            outline: none;
+            width: 100%;
+            font-size: 16px;
+        }
+
+        
+        .post-card {
+            padding: 18px;
+            background: white;
+            border-radius: 18px;
+            margin-bottom: 22px;
+            box-shadow: 0px 5px 14px rgba(0,0,0,0.12);
+            transition: 0.25s;
+            animation: fadeUp 0.7s ease;
+        }
+
+        .post-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.18);
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(18px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .profile-img {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            border: 3px solid #52e0ff;
+        }
+
+        .stats span {
+            margin-right: 16px;
+            font-size: 14px;
+            color: #555;
+        }
+
+       
+        .chart-box {
+            padding: 15px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+            position: sticky;
+            top: 15px;
+        }
